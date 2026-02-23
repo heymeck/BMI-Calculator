@@ -1,0 +1,6 @@
+#folder
+/node_modules/
+
+#files
+dist/output.css
+
